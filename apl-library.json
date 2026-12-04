@@ -1,0 +1,20 @@
+{
+  "name": "opentracing",
+  "package": "opentracing",
+  "version": "1.0.0",
+  "title": "مكتبة opentracing — مكتبة opentracing للغة APL للغة APL",
+  "description": "مكتبة opentracing للغة APL. كلمات عربية للغة APL تلف حزمة opentracing.",
+  "entry": "opentracing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "opentracing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opentracing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opentracing"
+}
