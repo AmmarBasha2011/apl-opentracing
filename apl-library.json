@@ -3,7 +3,7 @@
  "package": "opentracing",
  "version": "1.0.0",
  "title": "مكتبة opentracing للغة APL",
- "description": "مكتبة opentracing للغة APL. كلمات عربية للغة APL تلف حزمة opentracing.",
+ "description": "تتبّع الطلبات الموزّعة بأسماء عربية: الأوسمة والسياقات والاختبارات.",
  "entry": "opentracing_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
